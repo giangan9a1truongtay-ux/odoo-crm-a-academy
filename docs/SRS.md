@@ -117,7 +117,7 @@ A-Academy nhận khoảng vài trăm lượt đăng ký tư vấn mỗi tháng q
 | CRM-FR-01 | Tiếp nhận và phân công lead; lead có nguồn và người chịu trách nhiệm | CRM-MF-01 | CRM-AC-01 | Bảo | Cao | ⬜ Kế hoạch |
 | CRM-FR-02 | Đánh giá lead và tạo cơ hội; cơ hội có nguồn rõ ràng | CRM-MF-02 | CRM-AC-02 | Huy | Cao | ⬜ Kế hoạch |
 | CRM-FR-03 | Quản lý pipeline và giai đoạn; phản ánh giai đoạn và giá trị hiện hành | CRM-MF-03 | CRM-AC-03 | Linh | Cao | ⬜ Kế hoạch |
-| CRM-FR-04 | Lập và hoàn thành hoạt động chăm sóc liên kết khách hàng | CRM-MF-04 | CRM-AC-04 | Ngân | Cao | ⬜ Kế hoạch |
+| CRM-FR-04 | Lập và hoàn thành hoạt động chăm sóc liên kết khách hàng | CRM-MF-04 | CRM-AC-04 | Ngân | Cao | 🟨 Kế hoạch |
 | CRM-FR-05 | Bàn giao cơ hội cho báo giá và hợp nhất hồ sơ | CRM-MF-05 | CRM-AC-05 | Phúc | Cao | ⬜ Kế hoạch |
 | CRM-FR-06 | Chấm xác suất chuyển đổi lead theo snapshot bằng model tự huấn luyện | CRM-MF-06 | CRM-AC-06 | Quân | Cao | ⬜ Kế hoạch |
 | CRM-FR-07 | Phát hiện lead/khách trùng có sai khác thông tin bằng model tự huấn luyện | CRM-MF-07 | CRM-AC-07 | Quân | Cao | ⬜ Kế hoạch |
